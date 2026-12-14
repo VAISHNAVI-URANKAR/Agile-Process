@@ -19,4 +19,4 @@ This project is developed as part of an Agile Practical assignment to understand
 -feature branches: individual features
 ### Homepage
 
-!(image not found)[Coading](home.jpeg)
+!(image not found)[Coading](home.webp)
