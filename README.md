@@ -11,7 +11,7 @@ This project is developed as part of an Agile Practical assignment to understand
 1. Html&css
 2. bootstrap
 3. python backend
-- *Github*
+- **Github**
 - **Agile Board**
 - **Markdown**
 ## Branching Strategy
