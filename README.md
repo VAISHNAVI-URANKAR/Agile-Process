@@ -17,3 +17,6 @@ This project is developed as part of an Agile Practical assignment to understand
 ## Branching Strategy
 -main: stable code
 -feature branches: individual features
+### Homepage
+
+!(image not found)[Coading](home.jpeg)
