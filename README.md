@@ -14,6 +14,6 @@ This project is developed as part of an Agile Practical assignment to understand
 - *Github*
 - **Agile Board**
 - **Markdown**
-##Branching Strategy
+## Branching Strategy
 -main: stable code
 -feature branches: individual features
